@@ -15,7 +15,3 @@ La versión portátil incluye el ejecutable y sus dependencias. El código fuent
 ## Uso responsable
 
 Utiliza la aplicación únicamente con contenido para el que tengas autorización y respeta las condiciones de los servicios utilizados.
-
-## Licencias
-
-Los componentes de terceros conservan sus respectivas licencias. La licencia del código propio está pendiente de definir.
