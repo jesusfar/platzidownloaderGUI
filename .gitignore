@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+# Runtime data
+*.log
+logs/
+cache/
+.cache/
+cookies/
+history/
+user_data/
+# Local settings
+.env
+.env.*
+# Build artifacts
+build/
+dist/
+_internal/
+*.exe
+*.zip
