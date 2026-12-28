@@ -1,0 +1,1 @@
+Aplicación de escritorio para Windows con interfaz gráfica para gestionar descargas de contenido autorizado. Distribución portátil con dependencias incluidas.
